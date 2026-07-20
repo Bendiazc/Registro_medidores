@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Registro de medidores</string>
+
+    <string name="registro_medidor">Registro de medidor</string>
+    <string name="valor_medidor">Valor del medidor</string>
+    <string name="fecha">Fecha</string>
+    <string name="formato_fecha">2026-07-19</string>
+    <string name="tipo_medidor">Tipo de medidor</string>
+
+    <string name="agua">Agua</string>
+    <string name="luz">Luz</string>
+    <string name="gas">Gas</string>
+
+    <string name="guardar_medicion">Guardar medición</string>
+    <string name="agregar_medicion">Agregar medición</string>
+    <string name="sin_mediciones">No existen mediciones registradas</string>
+
+    <string name="error_valor">Ingrese un valor válido</string>
+    <string name="error_fecha">Ingrese una fecha</string>
+</resources>

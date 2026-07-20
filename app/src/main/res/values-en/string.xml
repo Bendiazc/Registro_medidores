@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Meter readings</string>
+    <string name="registro_medidor">Meter reading</string>
+    <string name="valor_medidor">Meter value</string>
+    <string name="fecha">Date</string>
+    <string name="formato_fecha">2026-07-19</string>
+    <string name="tipo_medidor">Meter type</string>
+
+    <string name="agua">Water</string>
+    <string name="luz">Electricity</string>
+    <string name="gas">Gas</string>
+
+    <string name="guardar_medicion">Save reading</string>
+    <string name="agregar_medicion">Add reading</string>
+    <string name="sin_mediciones">No readings registered</string>
+
+    <string name="error_valor">Enter a valid value</string>
+    <string name="error_fecha">Enter a date</string>
+</resources>
